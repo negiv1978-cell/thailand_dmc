@@ -1,0 +1,600 @@
+{
+  "is_submittable": 1,
+  "autoname": "naming_series:",
+  "title_field": "guest_group_name",
+  "search_fields": "agent,guest_group_name,status,quotation_currency",
+  "fields": [
+    {
+      "fieldname": "naming_series",
+      "label": "Series",
+      "fieldtype": "Select",
+      "options": "TH-QTN-.YYYY.-.####",
+      "default": "TH-QTN-.YYYY.-.####",
+      "reqd": 1
+    },
+    {
+      "fieldname": "status",
+      "label": "Status",
+      "fieldtype": "Select",
+      "options": "Draft\nQuoted\nRevised\nConfirmed\nLost",
+      "default": "Draft",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "agent",
+      "label": "Travel Agent / Client",
+      "fieldtype": "Link",
+      "options": "DMC Agent",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "guest_group_name",
+      "label": "Guest / Group Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "quotation_date",
+      "label": "Quotation Date",
+      "fieldtype": "Date",
+      "default": "Today",
+      "reqd": 1
+    },
+    {
+      "fieldname": "valid_until",
+      "label": "Valid Until",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "travel_start_date",
+      "label": "Arrival Date",
+      "fieldtype": "Date",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "travel_end_date",
+      "label": "Departure Date",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "total_nights",
+      "label": "Total Nights",
+      "fieldtype": "Int",
+      "read_only": 1,
+      "default": "0"
+    },
+    {
+      "fieldname": "sec_pax",
+      "fieldtype": "Section Break",
+      "label": "Pax Breakdown"
+    },
+    {
+      "fieldname": "adults",
+      "label": "Adults",
+      "fieldtype": "Int",
+      "default": "2",
+      "reqd": 1
+    },
+    {
+      "fieldname": "children_with_bed",
+      "label": "Children With Bed (CWB)",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "col_break_pax",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "children_no_bed",
+      "label": "Children No Bed (CNB)",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "infants",
+      "label": "Infants",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "total_pax",
+      "label": "Total Pax",
+      "fieldtype": "Int",
+      "read_only": 1,
+      "default": "2"
+    },
+    {
+      "fieldname": "sec_roe",
+      "fieldtype": "Section Break",
+      "label": "Multi-Currency & ROE Snapshot (USD / THB / INR)"
+    },
+    {
+      "fieldname": "quotation_currency",
+      "label": "Billing / Quote Currency",
+      "fieldtype": "Select",
+      "options": "INR\nUSD\nTHB",
+      "default": "INR",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "roe_reference",
+      "label": "ROE Master Ref",
+      "fieldtype": "Link",
+      "options": "DMC Currency ROE"
+    },
+    {
+      "fieldname": "freeze_roe",
+      "label": "Freeze ROE (Do not auto-update)",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "col_break_roe",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "roe_thb_per_usd",
+      "label": "1 USD = ? THB",
+      "fieldtype": "Float",
+      "precision": "4",
+      "default": "34.50",
+      "reqd": 1
+    },
+    {
+      "fieldname": "roe_inr_per_usd",
+      "label": "1 USD = ? INR",
+      "fieldtype": "Float",
+      "precision": "4",
+      "default": "84.50",
+      "reqd": 1
+    },
+    {
+      "fieldname": "roe_inr_per_thb",
+      "label": "1 THB = ? INR",
+      "fieldtype": "Float",
+      "precision": "6",
+      "read_only": 1
+    },
+    {
+      "fieldname": "tab_hotels",
+      "fieldtype": "Section Break",
+      "label": "1. Hotels & Accommodation"
+    },
+    {
+      "fieldname": "hotels",
+      "label": "Hotels",
+      "fieldtype": "Table",
+      "options": "DMC Quotation Hotel"
+    },
+    {
+      "fieldname": "tab_transfers",
+      "fieldtype": "Section Break",
+      "label": "2. Transfers & Transport"
+    },
+    {
+      "fieldname": "transfers",
+      "label": "Transfers",
+      "fieldtype": "Table",
+      "options": "DMC Quotation Transfer"
+    },
+    {
+      "fieldname": "tab_tours",
+      "fieldtype": "Section Break",
+      "label": "3. Tours & Excursions"
+    },
+    {
+      "fieldname": "tours",
+      "label": "Tours & Activities",
+      "fieldtype": "Table",
+      "options": "DMC Quotation Tour"
+    },
+    {
+      "fieldname": "tab_meals",
+      "fieldtype": "Section Break",
+      "label": "4. Meals & Restaurants"
+    },
+    {
+      "fieldname": "meals",
+      "label": "Meals",
+      "fieldtype": "Table",
+      "options": "DMC Quotation Meal"
+    },
+    {
+      "fieldname": "tab_misc",
+      "fieldtype": "Section Break",
+      "label": "5. Visa, Guide, Insurance & Misc"
+    },
+    {
+      "fieldname": "misc_services",
+      "label": "Visa & Misc Services",
+      "fieldtype": "Table",
+      "options": "DMC Quotation Misc"
+    },
+    {
+      "fieldname": "sec_markup",
+      "fieldtype": "Section Break",
+      "label": "Markup, Taxes & Fees"
+    },
+    {
+      "fieldname": "markup_type",
+      "label": "Markup Type",
+      "fieldtype": "Select",
+      "options": "Percentage\nFixed Per Pax\nFixed Total",
+      "default": "Percentage"
+    },
+    {
+      "fieldname": "markup_value",
+      "label": "Markup Value",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "10"
+    },
+    {
+      "fieldname": "col_break_tax",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "apply_thailand_vat",
+      "label": "Apply Thailand VAT",
+      "fieldtype": "Check",
+      "default": "0"
+    },
+    {
+      "fieldname": "thailand_vat_percent",
+      "label": "Thailand VAT %",
+      "fieldtype": "Percent",
+      "default": "7"
+    },
+    {
+      "fieldname": "bank_fee_percent",
+      "label": "Bank / Remittance Fee %",
+      "fieldtype": "Percent",
+      "default": "0"
+    },
+    {
+      "fieldname": "india_gst_tcs_percent",
+      "label": "India GST / TCS % (Optional)",
+      "fieldtype": "Percent",
+      "default": "0"
+    },
+    {
+      "fieldname": "sec_summary",
+      "fieldtype": "Section Break",
+      "label": "Multi-Currency Costing Summary (THB / USD / INR)"
+    },
+    {
+      "fieldname": "hotel_total_thb",
+      "label": "Hotels Net (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "transfer_total_thb",
+      "label": "Transfers Net (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "tour_total_thb",
+      "label": "Tours Net (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "meal_total_thb",
+      "label": "Meals Net (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "misc_total_thb",
+      "label": "Misc Net (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "col_break_sum1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "total_net_thb",
+      "label": "Total Net (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "markup_thb",
+      "label": "Markup (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "tax_fee_thb",
+      "label": "Taxes & Fees (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "grand_total_thb",
+      "label": "Grand Total (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "col_break_sum2",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "total_net_usd",
+      "label": "Total Net (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "markup_usd",
+      "label": "Markup (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "tax_fee_usd",
+      "label": "Taxes & Fees (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "grand_total_usd",
+      "label": "Grand Total (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "col_break_sum3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "total_net_inr",
+      "label": "Total Net (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "markup_inr",
+      "label": "Markup (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "tax_fee_inr",
+      "label": "Taxes & Fees (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "grand_total_inr",
+      "label": "Grand Total (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "bold": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "sec_per_pax",
+      "fieldtype": "Section Break",
+      "label": "Selected Currency Selling Summary"
+    },
+    {
+      "fieldname": "grand_total_selected",
+      "label": "Grand Total (Billing Currency)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "col_break_pp",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "per_adult_selling",
+      "label": "Per Paying Pax Selling",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "bold": 1
+    },
+    {
+      "fieldname": "per_adult_only_selling",
+      "label": "Per Adult Only Selling",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "sec_terms",
+      "fieldtype": "Section Break",
+      "label": "Inclusions, Exclusions & Terms"
+    },
+    {
+      "fieldname": "inclusions",
+      "label": "Inclusions",
+      "fieldtype": "Text Editor"
+    },
+    {
+      "fieldname": "exclusions",
+      "label": "Exclusions",
+      "fieldtype": "Text Editor"
+    },
+    {
+      "fieldname": "terms_conditions",
+      "label": "Terms & Cancellation Policy",
+      "fieldtype": "Text Editor"
+    },
+    {
+      "fieldname": "amended_from",
+      "label": "Amended From",
+      "fieldtype": "Link",
+      "options": "DMC Quotation",
+      "no_copy": 1,
+      "print_hide": 1,
+      "read_only": 1
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Quotation",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "submit": 1,
+      "cancel": 1,
+      "amend": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "submit": 1,
+      "cancel": 0,
+      "amend": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "field_order": [
+    "naming_series",
+    "status",
+    "agent",
+    "guest_group_name",
+    "col_break_1",
+    "quotation_date",
+    "valid_until",
+    "travel_start_date",
+    "travel_end_date",
+    "total_nights",
+    "sec_pax",
+    "adults",
+    "children_with_bed",
+    "col_break_pax",
+    "children_no_bed",
+    "infants",
+    "total_pax",
+    "sec_roe",
+    "quotation_currency",
+    "roe_reference",
+    "freeze_roe",
+    "col_break_roe",
+    "roe_thb_per_usd",
+    "roe_inr_per_usd",
+    "roe_inr_per_thb",
+    "tab_hotels",
+    "hotels",
+    "tab_transfers",
+    "transfers",
+    "tab_tours",
+    "tours",
+    "tab_meals",
+    "meals",
+    "tab_misc",
+    "misc_services",
+    "sec_markup",
+    "markup_type",
+    "markup_value",
+    "col_break_tax",
+    "apply_thailand_vat",
+    "thailand_vat_percent",
+    "bank_fee_percent",
+    "india_gst_tcs_percent",
+    "sec_summary",
+    "hotel_total_thb",
+    "transfer_total_thb",
+    "tour_total_thb",
+    "meal_total_thb",
+    "misc_total_thb",
+    "col_break_sum1",
+    "total_net_thb",
+    "markup_thb",
+    "tax_fee_thb",
+    "grand_total_thb",
+    "col_break_sum2",
+    "total_net_usd",
+    "markup_usd",
+    "tax_fee_usd",
+    "grand_total_usd",
+    "col_break_sum3",
+    "total_net_inr",
+    "markup_inr",
+    "tax_fee_inr",
+    "grand_total_inr",
+    "sec_per_pax",
+    "grand_total_selected",
+    "col_break_pp",
+    "per_adult_selling",
+    "per_adult_only_selling",
+    "sec_terms",
+    "inclusions",
+    "exclusions",
+    "terms_conditions",
+    "amended_from"
+  ]
+}

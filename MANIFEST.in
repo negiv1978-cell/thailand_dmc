@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include thailand_dmc *.css
+recursive-include thailand_dmc *.csv
+recursive-include thailand_dmc *.html
+recursive-include thailand_dmc *.ico
+recursive-include thailand_dmc *.js
+recursive-include thailand_dmc *.json
+recursive-include thailand_dmc *.md
+recursive-include thailand_dmc *.png
+recursive-include thailand_dmc *.py
+recursive-include thailand_dmc *.svg
+recursive-include thailand_dmc *.txt
+recursive-exclude thailand_dmc *.pyc

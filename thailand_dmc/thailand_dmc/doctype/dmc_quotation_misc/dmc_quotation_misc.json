@@ -1,0 +1,107 @@
+{
+  "istable": 1,
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "service",
+      "label": "Visa / Misc Service",
+      "fieldtype": "Link",
+      "options": "DMC Visa Misc",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "category",
+      "label": "Category",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "charge_basis",
+      "label": "Basis",
+      "fieldtype": "Select",
+      "options": "Per Pax\nPer Group\nPer Day",
+      "default": "Per Pax",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "qty",
+      "label": "Qty / Pax / Days",
+      "fieldtype": "Int",
+      "default": "1",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "currency",
+      "label": "Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1
+    },
+    {
+      "fieldname": "unit_rate",
+      "label": "Net Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "line_total_native",
+      "label": "Total (Native)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_thb",
+      "label": "Total (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_usd",
+      "label": "Total (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_inr",
+      "label": "Total (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Data"
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Quotation Misc",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [],
+  "field_order": [
+    "service",
+    "category",
+    "charge_basis",
+    "qty",
+    "currency",
+    "unit_rate",
+    "line_total_native",
+    "line_total_thb",
+    "line_total_usd",
+    "line_total_inr",
+    "remarks"
+  ]
+}

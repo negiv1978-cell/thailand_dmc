@@ -1,0 +1,186 @@
+{
+  "istable": 1,
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "day_label",
+      "label": "Day",
+      "fieldtype": "Data",
+      "default": "Day 1",
+      "columns": 1
+    },
+    {
+      "fieldname": "check_in",
+      "label": "Check-In",
+      "fieldtype": "Date",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "check_out",
+      "label": "Check-Out",
+      "fieldtype": "Date"
+    },
+    {
+      "fieldname": "nights",
+      "label": "Nights",
+      "fieldtype": "Int",
+      "default": "1",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Link",
+      "options": "DMC Destination",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "hotel",
+      "label": "Hotel",
+      "fieldtype": "Link",
+      "options": "DMC Hotel",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "room_category",
+      "label": "Room Category",
+      "fieldtype": "Data",
+      "default": "Standard / Deluxe",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "meal_plan",
+      "label": "Meal Plan",
+      "fieldtype": "Select",
+      "options": "BB\nRO\nHB\nFB\nAI",
+      "default": "BB",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "no_of_rooms",
+      "label": "Rooms",
+      "fieldtype": "Int",
+      "default": "1",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "extra_beds",
+      "label": "Extra Beds",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "cwb_count",
+      "label": "CWB",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "cnb_count",
+      "label": "CNB",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1
+    },
+    {
+      "fieldname": "room_rate",
+      "label": "Rate / Room / Night",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "extra_bed_rate",
+      "label": "Extra Bed Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "0"
+    },
+    {
+      "fieldname": "cwb_rate",
+      "label": "CWB Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "0"
+    },
+    {
+      "fieldname": "cnb_rate",
+      "label": "CNB Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "0"
+    },
+    {
+      "fieldname": "line_total_native",
+      "label": "Total (Native)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_thb",
+      "label": "Total (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_usd",
+      "label": "Total (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_inr",
+      "label": "Total (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "in_list_view": 1
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Quotation Hotel",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [],
+  "field_order": [
+    "day_label",
+    "check_in",
+    "check_out",
+    "nights",
+    "destination",
+    "hotel",
+    "room_category",
+    "meal_plan",
+    "no_of_rooms",
+    "extra_beds",
+    "cwb_count",
+    "cnb_count",
+    "currency",
+    "room_rate",
+    "extra_bed_rate",
+    "cwb_rate",
+    "cnb_rate",
+    "line_total_native",
+    "line_total_thb",
+    "line_total_usd",
+    "line_total_inr"
+  ]
+}

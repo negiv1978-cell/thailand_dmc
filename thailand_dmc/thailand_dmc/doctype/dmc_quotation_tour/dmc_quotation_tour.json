@@ -1,0 +1,154 @@
+{
+  "istable": 1,
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "day_label",
+      "label": "Day",
+      "fieldtype": "Data",
+      "default": "Day 2",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "service_date",
+      "label": "Date",
+      "fieldtype": "Date",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Link",
+      "options": "DMC Destination",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "tour",
+      "label": "Tour / Activity",
+      "fieldtype": "Link",
+      "options": "DMC Tour Activity",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "tour_type",
+      "label": "Basis",
+      "fieldtype": "Select",
+      "options": "SIC (Shared)\nPrivate\nTicket Only",
+      "default": "SIC (Shared)",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "adults",
+      "label": "Adults",
+      "fieldtype": "Int",
+      "default": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "children",
+      "label": "Children",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "infants",
+      "label": "Infants",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1
+    },
+    {
+      "fieldname": "adult_rate",
+      "label": "Adult Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "child_rate",
+      "label": "Child Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "0"
+    },
+    {
+      "fieldname": "infant_rate",
+      "label": "Infant Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "0"
+    },
+    {
+      "fieldname": "line_total_native",
+      "label": "Total (Native)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_thb",
+      "label": "Total (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_usd",
+      "label": "Total (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_inr",
+      "label": "Total (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "remarks",
+      "label": "Remarks",
+      "fieldtype": "Data"
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Quotation Tour",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [],
+  "field_order": [
+    "day_label",
+    "service_date",
+    "destination",
+    "tour",
+    "tour_type",
+    "adults",
+    "children",
+    "infants",
+    "currency",
+    "adult_rate",
+    "child_rate",
+    "infant_rate",
+    "line_total_native",
+    "line_total_thb",
+    "line_total_usd",
+    "line_total_inr",
+    "remarks"
+  ]
+}

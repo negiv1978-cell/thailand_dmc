@@ -1,0 +1,135 @@
+{
+  "autoname": "field:meal_name",
+  "allow_rename": 1,
+  "title_field": "meal_name",
+  "search_fields": "meal_name,destination,cuisine,meal_type",
+  "fields": [
+    {
+      "fieldname": "meal_name",
+      "label": "Restaurant / Meal Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Link",
+      "options": "DMC Destination",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "cuisine",
+      "label": "Cuisine",
+      "fieldtype": "Select",
+      "options": "Indian Veg / Non-Veg\nIndian Pure Veg\nJain\nThai\nSeafood\nInternational Buffet\nGala Dinner",
+      "default": "Indian Veg / Non-Veg",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "meal_type",
+      "label": "Meal Type",
+      "fieldtype": "Select",
+      "options": "Lunch\nDinner\nBreakfast\nLunch + Dinner\nHigh Tea",
+      "default": "Dinner",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Rate Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "adult_net_rate",
+      "label": "Adult Net Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "child_net_rate",
+      "label": "Child Net Rate",
+      "fieldtype": "Float",
+      "precision": "2"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Menu / Remarks",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Meal Restaurant",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "field_order": [
+    "meal_name",
+    "destination",
+    "cuisine",
+    "meal_type",
+    "col_break_1",
+    "currency",
+    "adult_net_rate",
+    "child_net_rate",
+    "is_active",
+    "notes"
+  ]
+}

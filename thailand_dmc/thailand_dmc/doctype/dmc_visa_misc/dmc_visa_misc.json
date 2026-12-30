@@ -1,0 +1,119 @@
+{
+  "autoname": "field:service_name",
+  "allow_rename": 1,
+  "title_field": "service_name",
+  "search_fields": "service_name,category,charge_basis",
+  "fields": [
+    {
+      "fieldname": "service_name",
+      "label": "Service Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "category",
+      "label": "Category",
+      "fieldtype": "Select",
+      "options": "Visa / E-Visa\nTour Guide\nTravel Insurance\nSIM Card / eSIM\nAirport Fast Track\nPorterage\nWater / Snacks\nHoneymoon Setup\nNational Park Fee\nOther",
+      "default": "Tour Guide",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "charge_basis",
+      "label": "Charge Basis",
+      "fieldtype": "Select",
+      "options": "Per Pax\nPer Group\nPer Day",
+      "default": "Per Pax",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Rate Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "net_rate",
+      "label": "Net Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Visa Misc",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "field_order": [
+    "service_name",
+    "category",
+    "charge_basis",
+    "col_break_1",
+    "currency",
+    "net_rate",
+    "is_active",
+    "notes"
+  ]
+}

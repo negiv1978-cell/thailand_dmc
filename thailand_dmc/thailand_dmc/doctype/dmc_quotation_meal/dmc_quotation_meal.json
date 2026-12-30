@@ -1,0 +1,129 @@
+{
+  "istable": 1,
+  "editable_grid": 1,
+  "fields": [
+    {
+      "fieldname": "day_label",
+      "label": "Day",
+      "fieldtype": "Data",
+      "default": "Day 1",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "service_date",
+      "label": "Date",
+      "fieldtype": "Date",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Link",
+      "options": "DMC Destination"
+    },
+    {
+      "fieldname": "meal",
+      "label": "Restaurant / Meal",
+      "fieldtype": "Link",
+      "options": "DMC Meal Restaurant",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "meal_type",
+      "label": "Meal Type",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "adults",
+      "label": "Adults",
+      "fieldtype": "Int",
+      "default": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "children",
+      "label": "Children",
+      "fieldtype": "Int",
+      "default": "0"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1
+    },
+    {
+      "fieldname": "adult_rate",
+      "label": "Adult Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "child_rate",
+      "label": "Child Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "0"
+    },
+    {
+      "fieldname": "line_total_native",
+      "label": "Total (Native)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_thb",
+      "label": "Total (THB)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_usd",
+      "label": "Total (USD)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1
+    },
+    {
+      "fieldname": "line_total_inr",
+      "label": "Total (INR)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "read_only": 1,
+      "in_list_view": 1
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Quotation Meal",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [],
+  "field_order": [
+    "day_label",
+    "service_date",
+    "destination",
+    "meal",
+    "meal_type",
+    "adults",
+    "children",
+    "currency",
+    "adult_rate",
+    "child_rate",
+    "line_total_native",
+    "line_total_thb",
+    "line_total_usd",
+    "line_total_inr"
+  ]
+}

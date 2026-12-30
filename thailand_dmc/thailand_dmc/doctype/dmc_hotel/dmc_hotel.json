@@ -1,0 +1,153 @@
+{
+  "autoname": "field:hotel_name",
+  "allow_rename": 1,
+  "title_field": "hotel_name",
+  "search_fields": "hotel_name,destination,star_rating,zone",
+  "fields": [
+    {
+      "fieldname": "hotel_name",
+      "label": "Hotel Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Link",
+      "options": "DMC Destination",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "star_rating",
+      "label": "Star Rating",
+      "fieldtype": "Select",
+      "options": "3 Star\n4 Star\n4.5 Star\n5 Star\nResort\nVilla\nBoutique",
+      "default": "4 Star",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "zone",
+      "label": "Area / Zone",
+      "fieldtype": "Data",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "default_currency",
+      "label": "Contract Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB"
+    },
+    {
+      "fieldname": "contact_email",
+      "label": "Reservation Email",
+      "fieldtype": "Data",
+      "options": "Email"
+    },
+    {
+      "fieldname": "contact_phone",
+      "label": "Phone",
+      "fieldtype": "Data"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "sec_rates",
+      "fieldtype": "Section Break",
+      "label": "Contracted Room Rates"
+    },
+    {
+      "fieldname": "room_rates",
+      "label": "Room Rates",
+      "fieldtype": "Table",
+      "options": "DMC Hotel Room Rate"
+    },
+    {
+      "fieldname": "sec_notes",
+      "fieldtype": "Section Break",
+      "label": "Policies & Notes"
+    },
+    {
+      "fieldname": "child_policy",
+      "label": "Child Policy",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "cancellation_policy",
+      "label": "Cancellation Policy",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Hotel",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "field_order": [
+    "hotel_name",
+    "destination",
+    "star_rating",
+    "zone",
+    "col_break_1",
+    "default_currency",
+    "contact_email",
+    "contact_phone",
+    "is_active",
+    "sec_rates",
+    "room_rates",
+    "sec_notes",
+    "child_policy",
+    "cancellation_policy"
+  ]
+}

@@ -1,0 +1,19 @@
+[project]
+name = "thailand_dmc"
+authors = [
+    { name = "Thailand DMC", email = "info@thailanddmc.example.com" }
+]
+description = "Thailand DMC CRM & Quotation Builder with Multi-Currency (USD/THB/INR) ROE"
+requires-python = ">=3.10"
+readme = "README.md"
+dynamic = ["version"]
+dependencies = [
+    # "frappe>=15.0.0" # Installed via Frappe bench
+]
+
+[build-system]
+requires = ["flit_core >=3.4,<4"]
+build-backend = "flit_core.buildapi"
+
+[tool.bench.dev-dependencies]
+# development dependencies

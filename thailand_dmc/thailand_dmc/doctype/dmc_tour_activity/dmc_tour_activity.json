@@ -1,0 +1,161 @@
+{
+  "autoname": "field:tour_name",
+  "allow_rename": 1,
+  "title_field": "tour_name",
+  "search_fields": "tour_name,destination,tour_type",
+  "fields": [
+    {
+      "fieldname": "tour_name",
+      "label": "Tour / Activity Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Link",
+      "options": "DMC Destination",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "tour_type",
+      "label": "Tour Basis",
+      "fieldtype": "Select",
+      "options": "SIC (Shared)\nPrivate\nTicket Only",
+      "default": "SIC (Shared)",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "duration",
+      "label": "Duration",
+      "fieldtype": "Data",
+      "default": "Full Day"
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Rate Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "adult_net_rate",
+      "label": "Adult Net Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "child_net_rate",
+      "label": "Child Net Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "infant_net_rate",
+      "label": "Infant Net Rate",
+      "fieldtype": "Float",
+      "precision": "2",
+      "default": "0"
+    },
+    {
+      "fieldname": "includes_lunch",
+      "label": "Includes Lunch",
+      "fieldtype": "Check",
+      "default": "0"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "sec_desc",
+      "fieldtype": "Section Break",
+      "label": "Inclusions & Exclusions"
+    },
+    {
+      "fieldname": "inclusions",
+      "label": "Inclusions",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "exclusions",
+      "label": "Exclusions (e.g. National Park Fee)",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Tour Activity",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "field_order": [
+    "tour_name",
+    "destination",
+    "tour_type",
+    "duration",
+    "col_break_1",
+    "currency",
+    "adult_net_rate",
+    "child_net_rate",
+    "infant_net_rate",
+    "includes_lunch",
+    "is_active",
+    "sec_desc",
+    "inclusions",
+    "exclusions"
+  ]
+}

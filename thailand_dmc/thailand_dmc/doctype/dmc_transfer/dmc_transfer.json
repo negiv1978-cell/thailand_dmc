@@ -1,0 +1,142 @@
+{
+  "autoname": "field:transfer_name",
+  "allow_rename": 1,
+  "title_field": "transfer_name",
+  "search_fields": "transfer_name,destination,vehicle_type,transfer_type",
+  "fields": [
+    {
+      "fieldname": "transfer_name",
+      "label": "Transfer Service Name",
+      "fieldtype": "Data",
+      "reqd": 1,
+      "unique": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "destination",
+      "label": "Destination",
+      "fieldtype": "Link",
+      "options": "DMC Destination",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "transfer_type",
+      "label": "Transfer Type",
+      "fieldtype": "Select",
+      "options": "Airport Arrival\nAirport Departure\nIntercity\nHotel to Hotel\nFull Day Disposal\nHalf Day Disposal\nPier / Ferry Transfer",
+      "default": "Airport Arrival",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "vehicle_type",
+      "label": "Vehicle Type",
+      "fieldtype": "Select",
+      "options": "Sedan (1-3 Pax)\nSUV / Innova (1-4 Pax)\nToyota Commuter Van (1-9 Pax)\nVIP Alphard (1-5 Pax)\nMini Bus 18 Seater\nCoach 30 Seater\nCoach 40 Seater\nSpeedboat / Ferry",
+      "default": "Toyota Commuter Van (1-9 Pax)",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "max_pax",
+      "label": "Max Pax Capacity",
+      "fieldtype": "Int",
+      "default": "9"
+    },
+    {
+      "fieldname": "currency",
+      "label": "Rate Currency",
+      "fieldtype": "Select",
+      "options": "THB\nUSD\nINR",
+      "default": "THB",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "net_rate",
+      "label": "Net Rate (Per Vehicle)",
+      "fieldtype": "Float",
+      "precision": "2",
+      "reqd": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "duration_hours",
+      "label": "Approx. Duration (Hours)",
+      "fieldtype": "Float",
+      "precision": "1"
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active",
+      "fieldtype": "Check",
+      "default": "1"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes / Route Details",
+      "fieldtype": "Small Text"
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Transfer",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "field_order": [
+    "transfer_name",
+    "destination",
+    "transfer_type",
+    "vehicle_type",
+    "col_break_1",
+    "max_pax",
+    "currency",
+    "net_rate",
+    "duration_hours",
+    "is_active",
+    "notes"
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "autoname": "format:ROE-{effective_date}-{###}",
+  "title_field": "effective_date",
+  "fields": [
+    {
+      "fieldname": "effective_date",
+      "label": "Effective Date",
+      "fieldtype": "Date",
+      "reqd": 1,
+      "default": "Today",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "is_active",
+      "label": "Is Active ROE",
+      "fieldtype": "Check",
+      "default": "1",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "source",
+      "label": "Rate Source",
+      "fieldtype": "Data",
+      "default": "Manual / Daily Desk"
+    },
+    {
+      "fieldname": "col_break_1",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "buffer_percent",
+      "label": "FX Buffer / Cushion %",
+      "fieldtype": "Percent",
+      "default": "0",
+      "description": "Optional safety margin applied to effective rates for quotes"
+    },
+    {
+      "fieldname": "notes",
+      "label": "Notes",
+      "fieldtype": "Small Text"
+    },
+    {
+      "fieldname": "sec_base",
+      "fieldtype": "Section Break",
+      "label": "Base Exchange Rates (USD Pivot)"
+    },
+    {
+      "fieldname": "thb_per_usd",
+      "label": "1 USD = ? THB",
+      "fieldtype": "Float",
+      "precision": "4",
+      "reqd": 1,
+      "default": "34.50",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "col_break_2",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "inr_per_usd",
+      "label": "1 USD = ? INR",
+      "fieldtype": "Float",
+      "precision": "4",
+      "reqd": 1,
+      "default": "84.50",
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "sec_cross",
+      "fieldtype": "Section Break",
+      "label": "Auto-Calculated Cross Rates"
+    },
+    {
+      "fieldname": "inr_per_thb",
+      "label": "1 THB = ? INR",
+      "fieldtype": "Float",
+      "precision": "6",
+      "read_only": 1,
+      "in_list_view": 1
+    },
+    {
+      "fieldname": "thb_per_inr",
+      "label": "1 INR = ? THB",
+      "fieldtype": "Float",
+      "precision": "6",
+      "read_only": 1
+    },
+    {
+      "fieldname": "col_break_3",
+      "fieldtype": "Column Break"
+    },
+    {
+      "fieldname": "usd_per_thb",
+      "label": "1 THB = ? USD",
+      "fieldtype": "Float",
+      "precision": "6",
+      "read_only": 1
+    },
+    {
+      "fieldname": "usd_per_inr",
+      "label": "1 INR = ? USD",
+      "fieldtype": "Float",
+      "precision": "6",
+      "read_only": 1
+    },
+    {
+      "fieldname": "sec_eff",
+      "fieldtype": "Section Break",
+      "label": "Effective Rates (After Buffer)"
+    },
+    {
+      "fieldname": "effective_thb_per_usd",
+      "label": "Effective 1 USD = ? THB",
+      "fieldtype": "Float",
+      "precision": "4",
+      "read_only": 1
+    },
+    {
+      "fieldname": "effective_inr_per_usd",
+      "label": "Effective 1 USD = ? INR",
+      "fieldtype": "Float",
+      "precision": "4",
+      "read_only": 1
+    },
+    {
+      "fieldname": "effective_inr_per_thb",
+      "label": "Effective 1 THB = ? INR",
+      "fieldtype": "Float",
+      "precision": "6",
+      "read_only": 1
+    }
+  ],
+  "doctype": "DocType",
+  "module": "Thailand DMC",
+  "engine": "InnoDB",
+  "name": "DMC Currency ROE",
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "track_changes": 1,
+  "permissions": [
+    {
+      "role": "System Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales Manager",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 1,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    },
+    {
+      "role": "Sales User",
+      "read": 1,
+      "write": 1,
+      "create": 1,
+      "delete": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "report": 1,
+      "share": 1
+    }
+  ],
+  "field_order": [
+    "effective_date",
+    "is_active",
+    "source",
+    "col_break_1",
+    "buffer_percent",
+    "notes",
+    "sec_base",
+    "thb_per_usd",
+    "col_break_2",
+    "inr_per_usd",
+    "sec_cross",
+    "inr_per_thb",
+    "thb_per_inr",
+    "col_break_3",
+    "usd_per_thb",
+    "usd_per_inr",
+    "sec_eff",
+    "effective_thb_per_usd",
+    "effective_inr_per_usd",
+    "effective_inr_per_thb"
+  ]
+}

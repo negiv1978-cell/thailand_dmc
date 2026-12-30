@@ -1,0 +1,24 @@
+{
+  "doctype": "Workspace",
+  "name": "Thailand DMC",
+  "label": "Thailand DMC",
+  "title": "Thailand DMC",
+  "module": "Thailand DMC",
+  "icon": "globe",
+  "is_standard": 1,
+  "public": 1,
+  "sequence_id": 10.0,
+  "content": "[{\"id\":\"hdr1\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\"><b>Thailand DMC CRM &amp; Quotation Builder</b></span>\",\"col\":12}},{\"id\":\"sc1\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Quotation\",\"col\":4}},{\"id\":\"sc2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Currency ROE\",\"col\":4}},{\"id\":\"sc3\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Agent\",\"col\":4}},{\"id\":\"hdr2\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>Masters</b></span>\",\"col\":12}},{\"id\":\"sc4\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Hotel\",\"col\":3}},{\"id\":\"sc5\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Transfer\",\"col\":3}},{\"id\":\"sc6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Tour Activity\",\"col\":3}},{\"id\":\"sc7\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Meal Restaurant\",\"col\":3}},{\"id\":\"sc8\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Visa Misc\",\"col\":3}},{\"id\":\"sc9\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"DMC Destination\",\"col\":3}}]",
+  "shortcuts": [
+    {"type": "DocType", "link_to": "DMC Quotation", "label": "DMC Quotation", "color": "Blue", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Currency ROE", "label": "DMC Currency ROE", "color": "Green", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Agent", "label": "DMC Agent", "color": "Orange", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Hotel", "label": "DMC Hotel", "color": "Purple", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Transfer", "label": "DMC Transfer", "color": "Cyan", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Tour Activity", "label": "DMC Tour Activity", "color": "Yellow", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Meal Restaurant", "label": "DMC Meal Restaurant", "color": "Pink", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Visa Misc", "label": "DMC Visa Misc", "color": "Grey", "doc_view": "List"},
+    {"type": "DocType", "link_to": "DMC Destination", "label": "DMC Destination", "color": "Red", "doc_view": "List"}
+  ],
+  "links": []
+}
